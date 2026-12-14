@@ -1,0 +1,20 @@
+{
+  "name": "mwclient",
+  "package": "mwclient",
+  "version": "1.0.0",
+  "title": "مكتبة mwclient للغة APL",
+  "description": "مكتبة mwclient للغة APL. كلمات عربية للغة APL تلف حزمة mwclient.",
+  "entry": "mwclient_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "mwclient"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "mwclient"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-mwclient"
+}
